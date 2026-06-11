@@ -91,9 +91,16 @@ Before installing Git, the following factors were considered:
 
 ```bash
 git --version
-Issues Encountered
+
+## Issues Encountered
+
+### Issue 1
+
 One issue encountered was understanding the difference between Git Bash, Command Prompt, and PowerShell. Git Bash was selected because it provides Unix-like commands commonly used in software development.
+
+### Issue 2
 Another issue was learning how Git tracks staged and committed files.
+
 7. Possible Installation Disruptions
 The installation of Git may cause temporary disruptions such as:
 •	System restart requirements 
