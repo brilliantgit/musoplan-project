@@ -1,0 +1,12 @@
+Troupe Name: ABC Rock Band
+Genre: rock
+Minimum Duration: 2 hours
+Total Hourly Rate: $250
+My name is Jimmy. I am a Guitarist. I have been playing for 5 years. My hourly rate is $60. Interesting fact: The more strings you have, the better you are
+The more strings you have, the better you are
+My name is Kevin. I am a Bassist. I have been playing for 7 years. My hourly rate is $55. Interesting fact: Everyone loves a bassist
+Everyone loves a bassist
+My name is Mike. I am a Percussionist. I have been playing for 10 years. My hourly rate is $70. Interesting fact: Me drum
+Me drum
+My name is Sarah. I am a Flautist. I have been playing for 4 years. My hourly rate is $65. Interesting fact: 1989 heavy metal instrument of the year
+1989 heavy metal instrument of the year
