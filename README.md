@@ -144,7 +144,7 @@ git merge development
 ```
 ## Project Purpose
 
-The purpose of MusoPlan is to demonstrate Object-Oriented Programming concepts and software testing practices using Node.js.
+The purpose of MusoPlan is to clearly demonstrate Object-Oriented Programming concepts and software testing practices using Node.js.
 
 ## Author
 
