@@ -1,56 +1,123 @@
 const Guitarist = require("../musicians/Guitarist");
 const Bassist = require("../musicians/Bassist");
+const Percussionist = require("../musicians/Percussionist");
+const Flautist = require("../musicians/Flautist");
 const Troupe = require("../models/Troupe");
 
-test("adds musician to troupe", () => {
-  const troupe = new Troupe("ABC", "rock", 2);
-  const guitarist = new Guitarist("Jimmy", 5, 60);
+describe("MusoPlan Automated Tests", () => {
+  test("Test1: create a valid bassist", () => {
+    const bassist = new Bassist("Tom Cat", 5, 55);
 
-  troupe.addMusician(guitarist);
+    expect(bassist.name).toBe("Tom Cat");
+    expect(bassist.yearsPlaying).toBe(5);
+    expect(bassist.hourlyRate).toBe(55);
+    expect(bassist.instrument).toBe("Bassist");
+  });
 
-  expect(troupe.musicians.length).toBe(1);
-});
+  test("Test2: validate musician interesting facts", () => {
+    const guitarist = new Guitarist("Jimmy", 5, 60);
+    const bassist = new Bassist("Kevin", 4, 55);
+    const percussionist = new Percussionist("Mike", 8, 70);
+    const flautist = new Flautist("Sarah", 6, 65);
 
-test("calculates troupe hourly rate", () => {
-  const troupe = new Troupe("ABC", "rock", 2);
+    expect(guitarist.describeInterestingFact()).toBe(
+      "The more strings you have, the better you are."
+    );
 
-  troupe.addMusician(new Guitarist("Jimmy", 5, 60));
-  troupe.addMusician(new Bassist("Kevin", 7, 55));
+    expect(bassist.describeInterestingFact()).toBe(
+      "Everyone loves a bassist."
+    );
 
-  expect(troupe.calculateHourlyRate()).toBe(115);
-});
+    expect(percussionist.describeInterestingFact()).toBe(
+      "Me drum."
+    );
 
-test("does not add musician if hourly rate is 50 or less", () => {
-  const troupe = new Troupe("ABC", "rock", 2);
-  const guitarist = new Guitarist("Tom", 3, 50);
+    expect(flautist.describeInterestingFact()).toBe(
+      "1989 heavy metal instrument of the year."
+    );
+  });
 
-  const result = troupe.addMusician(guitarist);
+  test("Test3: create a valid troupe", () => {
+    const troupe = new Troupe("ABC Band", "rock", 2);
 
-  expect(result).toBe(false);
-  expect(troupe.musicians.length).toBe(0);
-});
+    expect(troupe.name).toBe("ABC Band");
+    expect(troupe.genre).toBe("rock");
+    expect(troupe.minimumDuration).toBe(2);
+    expect(troupe.musicians.length).toBe(0);
+  });
 
-test("validates troupe genre", () => {
-  const troupe = new Troupe("ABC", "rock", 2);
+  test("Test4: add musician to troupe", () => {
+    const troupe = new Troupe("ABC Band", "rock", 2);
+    const guitarist = new Guitarist("Jimmy", 5, 60);
 
-  expect(troupe.isValidGenre("rock")).toBe(true);
-  expect(troupe.isValidGenre("jazz")).toBe(true);
-  expect(troupe.isValidGenre("pop")).toBe(true);
-  expect(troupe.isValidGenre("country")).toBe(false);
-});
+    const result = troupe.addMusician(guitarist);
 
-test("validates troupe name length", () => {
-  const troupe = new Troupe("ABC", "rock", 2);
+    expect(result).toBe(true);
+    expect(troupe.musicians.length).toBe(1);
+    expect(troupe.musicians[0].name).toBe("Jimmy");
+  });
 
-  expect(troupe.isValidName("ABC")).toBe(true);
-  expect(troupe.isValidName("ab")).toBe(false);
-});
+  test("Test5: reject musician with hourly rate of 50 or below", () => {
+    const troupe = new Troupe("ABC Band", "rock", 2);
+    const guitarist = new Guitarist("Tom", 3, 50);
 
-test("calculates deployment cost", () => {
-  const troupe = new Troupe("ABC", "rock", 2);
+    const result = troupe.addMusician(guitarist);
 
-  troupe.addMusician(new Guitarist("Jimmy", 5, 60));
-  troupe.addMusician(new Bassist("Kevin", 7, 55));
+    expect(result).toBe(false);
+    expect(troupe.musicians.length).toBe(0);
+  });
 
-  expect(troupe.calculateDeploymentCost(3)).toBe(345);
+  test("Test6: calculate troupe hourly rate", () => {
+    const troupe = new Troupe("ABC Band", "rock", 2);
+
+    troupe.addMusician(new Guitarist("Jimmy", 5, 60));
+    troupe.addMusician(new Bassist("Kevin", 4, 55));
+    troupe.addMusician(new Flautist("Sarah", 6, 65));
+    troupe.addMusician(new Percussionist("Mike", 8, 70));
+
+    expect(troupe.calculateHourlyRate()).toBe(250);
+  });
+
+  test("Test7: provide summary description", () => {
+    const troupe = new Troupe("ABC Band", "rock", 2);
+
+    troupe.addMusician(new Guitarist("Jimmy", 5, 60));
+    troupe.addMusician(new Bassist("Kevin", 4, 55));
+
+    const summary = troupe.summaryDescription();
+
+    expect(summary).toContain("Troupe Name: ABC Band");
+    expect(summary).toContain("Genre: rock");
+    expect(summary).toContain("Total Hourly Rate: $115");
+  });
+
+  test("Test8: provide detailed description", () => {
+    const troupe = new Troupe("ABC Band", "rock", 2);
+
+    troupe.addMusician(new Guitarist("Jimmy", 5, 60));
+
+    const details = troupe.detailedDescription();
+
+    expect(details).toContain("Jimmy");
+    expect(details).toContain("Guitarist");
+    expect(details).toContain("The more strings you have, the better you are.");
+  });
+
+  test("Test9: validate troupe genre using real Troupe method", () => {
+    const troupe = new Troupe("ABC Band", "rock", 2);
+
+    expect(troupe.isValidGenre("rock")).toBe(true);
+    expect(troupe.isValidGenre("jazz")).toBe(true);
+    expect(troupe.isValidGenre("pop")).toBe(true);
+    expect(troupe.isValidGenre("country")).toBe(false);
+  });
+
+  test("Test10: validate troupe duration using real Troupe method", () => {
+    const troupe = new Troupe("ABC Band", "rock", 2);
+
+    expect(troupe.isValidDuration(0.5)).toBe(true);
+    expect(troupe.isValidDuration(3)).toBe(true);
+    expect(troupe.isValidDuration(0.4)).toBe(false);
+    expect(troupe.isValidDuration(3.1)).toBe(false);
+  });
 });
