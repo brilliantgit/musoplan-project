@@ -16,7 +16,7 @@ class Guitarist extends Musician {
    * @returns {string}
    */
   describeInterestingFact() {
-    return "The more strings you have, the better you are";
+    return "The more strings you have, the better you are.";
   }
 }
 
