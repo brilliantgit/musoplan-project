@@ -142,6 +142,9 @@ Merge development branch into main:
 git checkout main
 git merge development
 ```
+## Project Purpose
+
+The purpose of MusoPlan is to demonstrate Object-Oriented Programming concepts and software testing practices using Node.js.
 
 ## Author
 
