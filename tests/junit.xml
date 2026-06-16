@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="jest tests" tests="10" failures="0" errors="0" time="1.189">
+  <testsuite name="MusoPlan Automated Tests" errors="0" failures="0" skipped="0" timestamp="2026-06-16T10:36:54" time="0.994" tests="10">
+    <testcase classname="MusoPlan Automated Tests Test1: create a valid bassist" name="MusoPlan Automated Tests Test1: create a valid bassist" time="0.006">
+    </testcase>
+    <testcase classname="MusoPlan Automated Tests Test2: validate musician interesting facts" name="MusoPlan Automated Tests Test2: validate musician interesting facts" time="0.001">
+    </testcase>
+    <testcase classname="MusoPlan Automated Tests Test3: create a valid troupe" name="MusoPlan Automated Tests Test3: create a valid troupe" time="0">
+    </testcase>
+    <testcase classname="MusoPlan Automated Tests Test4: add musician to troupe" name="MusoPlan Automated Tests Test4: add musician to troupe" time="0.001">
+    </testcase>
+    <testcase classname="MusoPlan Automated Tests Test5: reject musician with hourly rate of 50 or below" name="MusoPlan Automated Tests Test5: reject musician with hourly rate of 50 or below" time="0">
+    </testcase>
+    <testcase classname="MusoPlan Automated Tests Test6: calculate troupe hourly rate" name="MusoPlan Automated Tests Test6: calculate troupe hourly rate" time="0.001">
+    </testcase>
+    <testcase classname="MusoPlan Automated Tests Test7: provide summary description" name="MusoPlan Automated Tests Test7: provide summary description" time="0.001">
+    </testcase>
+    <testcase classname="MusoPlan Automated Tests Test8: provide detailed description" name="MusoPlan Automated Tests Test8: provide detailed description" time="0.001">
+    </testcase>
+    <testcase classname="MusoPlan Automated Tests Test9: validate troupe genre using real Troupe method" name="MusoPlan Automated Tests Test9: validate troupe genre using real Troupe method" time="0.001">
+    </testcase>
+    <testcase classname="MusoPlan Automated Tests Test10: validate troupe duration using real Troupe method" name="MusoPlan Automated Tests Test10: validate troupe duration using real Troupe method" time="0.001">
+    </testcase>
+  </testsuite>
+</testsuites>
