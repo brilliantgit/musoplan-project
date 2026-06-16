@@ -16,7 +16,7 @@ class Percussionist extends Musician {
    * @returns {string}
    */
   describeInterestingFact() {
-    return "Me drum";
+    return "Me drum.";
   }
 }
 

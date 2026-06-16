@@ -16,7 +16,7 @@ class Bassist extends Musician {
    * @returns {string}
    */
   describeInterestingFact() {
-    return "Everyone loves a bassist";
+    return "Everyone loves a bassist.";
   }
 }
 

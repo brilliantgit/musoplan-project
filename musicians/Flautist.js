@@ -16,7 +16,7 @@ class Flautist extends Musician {
    * @returns {string}
    */
   describeInterestingFact() {
-    return "1989 heavy metal instrument of the year";
+    return "1989 heavy metal instrument of the year.";
   }
 }
 
