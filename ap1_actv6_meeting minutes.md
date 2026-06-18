@@ -1,7 +1,7 @@
 # Activity 6 Presentation Minutes – MusoPlan
 **Project:** MusoPlan  
-**Date:** [Insert Date]  
-**Location:** [Insert Location or Online Meeting]
+**Date:** [1/6/2026]  
+**Location:** [Teams Online]
 
 # Attendees
 

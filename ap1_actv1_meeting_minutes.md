@@ -2,8 +2,8 @@
 
 **Project:** MusoPlan  
 **Organisation:** Globex Corporation  
-**Date:** [Insert Date]  
-**Time:** [Insert Time]  
+**Date:** [2/2/2026]  
+**Time:** [1.24pm]  
 **Location:** [Insert Location / Online]  
 
 ## Attendees
@@ -105,10 +105,10 @@ The program should output:
 
 | Action | Responsible Person | Due Date |
 |---|---|---|
-| Prepare meeting minutes | Johnson Akanbi | [Insert Date] |
-| Prepare design report | Johnson Akanbi | [Insert Date] |
-| Research version control systems | Johnson Akanbi | [Insert Date] |
-| Initialise project repository | Johnson Akanbi | [Insert Date] |
+| Prepare meeting minutes | Johnson Akanbi | [9/2/2026] |
+| Prepare design report | Johnson Akanbi | [9/2/2026] |
+| Research version control systems | Johnson Akanbi | [9/2/2026] |
+| Initialise project repository | Johnson Akanbi | [9/2/2026] |
 
 ## Meeting Outcome
 
