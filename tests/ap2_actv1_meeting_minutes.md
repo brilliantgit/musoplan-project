@@ -3,8 +3,8 @@
 **Project:** MusoPlan  
 **Assessment Pack:** Assessment Pack 2  
 **Organisation:** Globex Corporation  
-**Date:** [Insert Date]  
-**Location:** [Insert Location / Online Meeting]
+**Date:** [15/6/2026]  
+**Location:** [Teams Online]
 
 # Attendees
 
